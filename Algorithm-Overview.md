@@ -20,11 +20,17 @@ The 2D grid can occasionally create some unexpected artifacts.  Look at the two 
 
 ![Example 2](https://raw.githubusercontent.com/sbj42/wally-fov/master/img/example2.png)
 
-Here we see what happens when bodies are adjacent to one another.
+Here we see what happens when bodies are adjacent to one another.  The three red blocks in a row on the south-west side form a kind of wall because their occlusion angles overlap.  This is a normal way to make walls in a field-of-view algorithm without explicit wall support.
+
+There's an important corner case when using bodies to form walls.  In the corner of the room it's important that the bodies on either side of the corner not occlude the corner body.  This is demonstrated in the example image by the orange block.  If the red blocks in front fully occluded the orange block, then the player wouldn't be able to see it, which spoils the shape of the room.  Because WallyFOV considers bodies just a little smaller than the tile, the player can see through a very small crack between those blocks.
+
+In the top-right, this means the player can see beyond the diagonally-adjacent blocks.  Since a tile is considered visible if any ray reaches any point inside it, the player can actually see quite a few tiles behind those blocks.
 
 ## Walls
 
 ![Example 3](https://raw.githubusercontent.com/sbj42/wally-fov/master/img/example3.png)
+
+Walls are more straightforward, in that they use an entire edge between two tiles.
 
 ## Walls and bodies
 
