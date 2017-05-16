@@ -30,8 +30,14 @@ In the top-right, this means the player can see beyond the diagonally-adjacent b
 
 ![Example 3](https://raw.githubusercontent.com/sbj42/wally-fov/master/img/example3.png)
 
-Walls are more straightforward, in that they use an entire edge between two tiles.
+When you add a wall to a map in WallyFOV, you specify a tile and a compass direction.  It will automatically add the corresponding wall on the other side.
+
+While bodies do not fill the entire tile, walls do fill the entire edge.  This is represented in the above diagram by the blue lines without the dashed lines beside them.  The wall just to the east of the player in this diagram covers a slightly wider angle than the body just to the easy of the player in the first diagram.  That small extra width is enough to put more tiles into shadow.
+
+Unlike the case of diagonally-adjacent bodies, there will never be a small crack between two wall which touch.
 
 ## Walls and bodies
 
 ![Example 4](https://raw.githubusercontent.com/sbj42/wally-fov/master/img/example4.png)
+
+This final example shows some cases where walls and bodies interact.  A wall diagonally-adjacent to a body (such as the orange block here) will leave a narrow crack, just as in the body-body case.  But here, note that only one side of that crack (the one on the body side) has the dashed line, which changes which tiles on the other side are visible.
