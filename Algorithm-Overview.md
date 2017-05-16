@@ -41,3 +41,7 @@ Unlike the case of diagonally-adjacent bodies, there will never be a small crack
 ![Example 4](https://raw.githubusercontent.com/sbj42/wally-fov/master/img/example4.png)
 
 This final example shows some cases where walls and bodies interact.  A wall diagonally-adjacent to a body (such as the orange block here) will leave a narrow crack, just as in the body-body case.  But here, note that only one side of that crack (the one on the body side) has the dashed line, which changes which tiles on the other side are visible.
+
+## See also
+
+[Roguebasin's pages on field-of-vision](http://www.roguebasin.com/index.php?title=Field_of_Vision)
