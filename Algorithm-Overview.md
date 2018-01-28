@@ -42,6 +42,10 @@ Unlike the case of diagonally-adjacent bodies, there will never be a small crack
 
 This final example shows some cases where walls and bodies interact.  A wall diagonally-adjacent to a body (such as the orange block here) will leave a narrow crack, just as in the body-body case.  But here, note that only one side of that crack (the one on the body side) has the dashed line, which changes which tiles on the other side are visible.
 
+## Portals, why not
+
+For more field-of-view goodness, check out the successor to this algorithm, [WarpField](https://github.com/sbj42/warp-field), which supports portals.
+
 ## See also
 
 [Roguebasin's pages on field-of-vision](http://www.roguebasin.com/index.php?title=Field_of_Vision)
